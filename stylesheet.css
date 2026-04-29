@@ -1,0 +1,11 @@
+.dnd-toggle-badge {
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 8px;
+    font-size: 8pt;
+    font-weight: bold;
+    padding: 1px 5px;
+    min-width: 10px;
+    margin-left: 2px;
+    text-align: center;
+}
