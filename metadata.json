@@ -1,0 +1,7 @@
+{
+  "uuid": "dnd-toggle@bruno",
+  "name": "DND Toggle",
+  "description": "One-click toggle for Do Not Disturb in the GNOME panel. Reflects state via icon (bell vs bell-crossed). Source: ~/Documents/code/js/extensions/dnd-toggle/",
+  "shell-version": ["48", "49", "50"],
+  "version": 1
+}
