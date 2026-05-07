@@ -77,15 +77,13 @@ class DndButton extends PanelMenu.Button {
     _trackSource(source) {
         if (this._sourceTracking.has(source))
             return;
-        const addedId = source.connect('notification-added', (_s, n) => {
+        const addedId = source.connect('notification-added', () => {
             this._count++;
-            console.log(`[dnd-toggle] +1 (count=${this._count}): ${n?.title}`);
             this._updateBadge();
         });
-        const removedId = source.connect('notification-removed', (_s, n) => {
+        const removedId = source.connect('notification-removed', () => {
             if (this._count > 0) {
                 this._count--;
-                console.log(`[dnd-toggle] -1 (count=${this._count}): ${n?.title}`);
                 this._updateBadge();
             }
         });
@@ -105,10 +103,8 @@ class DndButton extends PanelMenu.Button {
         if (this._count > 0) {
             this._badge.text = this._count > 99 ? '99+' : String(this._count);
             this._badge.visible = true;
-            console.log(`[dnd-toggle] badge -> visible=${this._badge.visible} text="${this._badge.text}"`);
         } else {
             this._badge.visible = false;
-            console.log(`[dnd-toggle] badge -> hidden`);
         }
     }
 
